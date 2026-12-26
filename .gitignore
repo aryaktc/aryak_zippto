@@ -1,0 +1,29 @@
+# Data and generated databases
+data/raw/
+data/clean/
+dataset/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Credentials and private key material
+.env
+.env.*
+*.env
+**/secrets/
+**/*secret*
+**/*credential*
+**/*api[_-]key*
+**/*token*
+*.pem
+*.key
+!app/README_SECRETS.md
+
+# Python / pytest / virtual environment artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
