@@ -17,6 +17,10 @@ India AI Open, Round 2 — Data Analyst (Build) entry.
 - **CFO Memo (1 page):** [report/cfo_memo.pdf](report/cfo_memo.pdf)
 - **Full Report:** [report/report.pdf](report/report.pdf) · [report/report.md](report/report.md)
 - **AI Log & Error Audit:** [AI_LOG.md](AI_LOG.md)
+- **12 Business Questions Outputs (M3): sql/03_questions_output.md
+- **Remaining SQL Outputs (M1, M2, M4, 7A): sql/other_sql_outputs.md
+- **Ask the Data Chat App (Bonus 7C): app/chat_app.py (local Streamlit app; deploy URL optional)
+
 
 ## Tech Stack
 DuckDB SQL, Python (`pandas`, `numpy`, `scipy`, `matplotlib`, `pyarrow`, `pytest`, plus `streamlit`/`requests` for optional 7C chat app), and Looker Studio (free tier). No ML libraries. All business logic lives in `sql/*.sql`.
