@@ -1,0 +1,9 @@
+city,behaviour,orders_scaled,avg_net_revenue,rider_cost,packaging
+Bengaluru,control,9552.38,126.8307,58.0,7.0
+Bengaluru,free_delivery,10577.92,103.3711,58.0,7.0
+Gurugram,control,4726.67,126.0785,58.0,7.0
+Gurugram,free_delivery,5760.81,101.4919,58.0,7.0
+Hyderabad,control,4809.42,128.2777,58.0,7.0
+Hyderabad,free_delivery,5312.85,102.3099,58.0,7.0
+Mumbai,control,8220.49,126.9323,58.0,7.0
+Mumbai,free_delivery,9709.84,101.4655,58.0,7.0
